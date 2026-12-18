@@ -31,6 +31,13 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://www.amscivilwork.in/blog',
   },
+  openGraph: {
+    title: 'Construction & Civil Engineering Blog | AMS Civil Construction Mumbai',
+    description: 'Expert technical guides, material price benchmarks, structural audit rules, and flooring comparisons for Mumbai, Pune & Maharashtra.',
+    url: 'https://www.amscivilwork.in/blog',
+    type: 'website',
+    images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'AMS Civil Construction Technical Blog' }],
+  },
 };
 
 export default async function BlogIndexPage() {

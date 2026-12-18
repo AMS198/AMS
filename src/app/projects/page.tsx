@@ -11,7 +11,7 @@ export const revalidate = false;
 export const metadata: Metadata = {
   title: 'Our Construction Portfolio | Bungalows & Renovation Projects Mumbai',
   description:
-    'Explore 250+ completed projects by AMS Civil Construction — luxury bungalows, flat renovations, bathrooms, modular kitchens & civil works across Mumbai, Navi Mumbai & Thane.',
+    'Explore 200+ completed projects by AMS Civil Construction — luxury bungalows, flat renovations, bathrooms, modular kitchens & civil works across Mumbai, Navi Mumbai & Thane.',
   keywords: [
     'construction projects Mumbai',
     'bungalow construction portfolio',
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Our Construction Portfolio | AMS Civil Construction Mumbai',
     description:
-      'Explore 250+ completed projects by AMS Civil Construction — luxury bungalows, flat renovations, bathrooms, modular kitchens & civil works.',
+      'Explore 200+ completed projects by AMS Civil Construction — luxury bungalows, flat renovations, bathrooms, modular kitchens & civil works.',
     url: 'https://www.amscivilwork.in/projects',
     type: 'website',
     images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'AMS Civil Construction Projects' }],
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Our Construction Projects | AMS Civil Mumbai',
-    description: '250+ completed bungalow construction & home renovation projects across Mumbai.',
+    description: '200+ completed bungalow construction & home renovation projects across Mumbai.',
     images: ['/og-image.jpg'],
   },
 };
@@ -77,7 +77,7 @@ export default async function ProjectsPage() {
         '@id': 'https://www.amscivilwork.in/projects#collection',
         url: 'https://www.amscivilwork.in/projects',
         name: 'Our Construction & Renovation Projects | AMS Civil Construction',
-        description: 'Explore 250+ completed projects by AMS Civil Construction across Mumbai, Navi Mumbai, and Thane.',
+        description: 'Explore 200+ completed projects by AMS Civil Construction across Mumbai, Navi Mumbai, and Thane.',
         isPartOf: {
           '@type': 'WebSite',
           '@id': 'https://www.amscivilwork.in/#website',

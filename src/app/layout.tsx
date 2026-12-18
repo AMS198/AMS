@@ -252,7 +252,7 @@ const jsonLd = {
       '@id':         'https://www.amscivilwork.in/#business',
       name:          'AMS Civil Construction',
       alternateName: ['AMS Construction', 'AMS Civil', 'AMS Civil Work', 'Mandal Civil Construction'],
-      description:   'India\'s trusted civil contractor with 10+ years experience. Premium bungalow construction, bathroom & kitchen renovation, tiles, flooring, POP, plaster, waterproofing, swimming pool, and compound wall work across 90+ cities in Maharashtra, Jharkhand, West Bengal, Karnataka & Goa.',
+      description:   'Mumbai & Pune\'s trusted civil contractor with 10+ years experience. Premium bungalow construction, bathroom & kitchen renovation, tiles, flooring, POP, plaster, waterproofing, swimming pool, and compound wall work across 695+ locations in Mumbai MMR, Pune, Maharashtra & Goa.',
       url:           'https://www.amscivilwork.in',
       telephone:     ['+918779391690', '+919004298911'],
       email:         'ams.constructionwork@gmail.com',
@@ -263,7 +263,7 @@ const jsonLd = {
         telephone:['+918779391690', '+919004298911'],
         worksFor: { '@id': 'https://www.amscivilwork.in/#business' },
       },
-      foundingDate: '2001',
+      foundingDate: '2014',
       numberOfEmployees: { '@type': 'QuantitativeValue', minValue: 50, maxValue: 100 },
       slogan: 'Building Dreams, Delivering Trust',
       address: {
@@ -278,28 +278,22 @@ const jsonLd = {
         latitude:    '19.0760',
         longitude:   '72.8777',
       },
-      /* ── ALL 90+ Locations ─────────────────────────── */
+      /* ── Mumbai MMR, Pune, Maharashtra & Goa Locations ─────── */
       areaServed: [
         /* South Mumbai */
-        'Dadar','Lower Parel','Worli','Prabhadevi','Colaba','Fort','Marine Lines','Byculla','Mahalaxmi','Churchgate','Tardeo','Parel','Mahim','Matunga','Grant Road',
+        'Dadar','Lower Parel','Worli','Prabhadevi','Colaba','Fort','Marine Lines','Byculla','Mahalaxmi','Churchgate','Tardeo','Parel','Mahim','Matunga','Grant Road','Malabar Hill','Cuffe Parade',
         /* Western Line */
         'Bandra','Khar','Santacruz','Vile Parle','Andheri','Juhu','Jogeshwari','Goregaon','Malad','Kandivali','Borivali','Dahisar','Mira Road','Bhayandar','Vasai','Naigaon','Nalasopara','Virar',
         /* Central Line */
         'Sion','Kurla','Ghatkopar','Vikhroli','Powai','Chembur','Bhandup','Mulund','Thane','Dombivli','Kalyan','Ulhasnagar','Ambernath','Badlapur',
-        /* Navi Mumbai */
-        'Vashi','Nerul','Belapur','Airoli','Ghansoli','Koparkhairane','Kharghar','Panvel','Uran',
-        /* Maharashtra */
-        'Pune','Hadapsar','Pimpri Chinchwad','Lonavala','Nasik','Nagpur','Aurangabad','Boisar','Igatpuri','Sinnar','Deolali','Wardha','Paithan','Waluj','Kamptee',
-        /* Jharkhand */
-        'Ranchi','Namkum','Bariatu','Jamshedpur','Sakchi','Dhanbad','Mango','Sindri','Hatia','Adityapur','Jharia',
-        /* West Bengal */
-        'Kolkata','Asansol','Siliguri','Salt Lake','Howrah','New Town','Durgapur','Raniganj',
-        /* Karnataka */
-        'Bangalore','Mysore','Davangere','Whitefield','Electronic City','Koramangala','Hunsur','Mandya',
-        /* Goa */
-        'Panjim','Margao','Vasco','Calangute',
+        /* Navi Mumbai & Alibaug */
+        'Vashi','Nerul','Belapur','Airoli','Ghansoli','Koparkhairane','Kharghar','Panvel','Uran','Alibaug',
+        /* Pune & PCMC */
+        'Pune','Koregaon Park','Kalyani Nagar','Baner','Balewadi','Hinjawadi','Wakad','Kothrud','Viman Nagar','Kharadi','Hadapsar','Magarpatta City','Pimpri Chinchwad','Lonavala',
+        /* Rest of Maharashtra & Goa */
+        'Nasik','Nagpur','Aurangabad','Boisar','Igatpuri','Panjim','Margao','Vasco','Calangute',
         /* Broad */
-        'Mumbai','Navi Mumbai','Maharashtra','India',
+        'Mumbai','Navi Mumbai','Thane','Pune','Maharashtra','India',
       ],
       /* ── AI Knowledge Signals ───────────────────────── */
       knowsAbout: [
@@ -366,7 +360,7 @@ const jsonLd = {
       '@id':            'https://www.amscivilwork.in/#website',
       url:              'https://www.amscivilwork.in',
       name:             'AMS Civil Construction',
-      description:      'India\'s trusted construction company — bungalows, renovations, tiles, flooring, POP, waterproofing & more across 90+ cities',
+      description:      'Mumbai & Pune\'s trusted civil contractor — bungalows, renovations, tiles, flooring, POP, waterproofing & more across 695+ Mumbai MMR & Pune localities',
       publisher:        { '@id': 'https://www.amscivilwork.in/#business' },
       inLanguage:       ['en-IN', 'hi-IN', 'mr-IN'],
       speakable: {

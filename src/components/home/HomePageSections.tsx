@@ -180,11 +180,10 @@ function HeroSection() {
           </div>
 
           {/* Stat cards */}
-          <div className="grid grid-cols-2 gap-4 animate-fadeIn"
-            style={{ animationDelay: '1s', opacity: 0 }}>
+          <div className="grid grid-cols-2 gap-4 animate-fadeUp">
             {heroStats.map((s, i) => (
               <div key={s.label} className="glass px-5 py-6 flex flex-col items-center text-center"
-                style={{ animationDelay: `${i * 0.4}s` }}>
+                style={{ animationDelay: `${i * 0.15}s` }}>
                 <div className="font-display font-black text-3xl text-gradient mb-1">
                   <CountUp value={s.value} />
                 </div>
@@ -1805,7 +1804,7 @@ function NetworkSection() {
               Dominating Mumbai &amp; Pune&apos;s <span className="text-gradient">Core Micro-Markets</span>
             </h2>
             <p className="text-slate-400 mt-4 text-sm leading-relaxed">
-              AMS Civil Construction is physically active across all 520+ localities in Mumbai, Thane, Navi Mumbai, Palghar &amp; Pune.
+              AMS Civil Construction is physically active across 695+ localities in Mumbai, Thane, Navi Mumbai, Palghar, Alibaug &amp; Pune.
               From high-end bungalow construction to luxury interior overhauls, select your neighborhood to get a certified engineer site inspection.
             </p>
           </div>

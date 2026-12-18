@@ -29,7 +29,7 @@ export default function LocalBusinessSchema() {
     'aggregateRating': {
       '@type': 'AggregateRating',
       'ratingValue': '4.9',
-      'reviewCount': '248',
+      'reviewCount': '142',
       'bestRating': '5',
       'worstRating': '1'
     },
@@ -93,9 +93,11 @@ export default function LocalBusinessSchema() {
       { '@type': 'AdministrativeArea', 'name': 'Malad' },
       { '@type': 'AdministrativeArea', 'name': 'Kharghar' },
       { '@type': 'City', 'name': 'Pune' },
-      { '@type': 'City', 'name': 'Kolkata' },
-      { '@type': 'City', 'name': 'Howrah' },
-      { '@type': 'City', 'name': 'Ranchi' }
+      { '@type': 'AdministrativeArea', 'name': 'Koregaon Park' },
+      { '@type': 'AdministrativeArea', 'name': 'Baner' },
+      { '@type': 'AdministrativeArea', 'name': 'Hinjawadi' },
+      { '@type': 'City', 'name': 'Alibaug' },
+      { '@type': 'City', 'name': 'Lonavala' }
     ],
     'knowsAbout': [
       'Civil Construction',

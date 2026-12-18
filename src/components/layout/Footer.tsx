@@ -52,7 +52,7 @@ const areaLinks = [
   { label: 'Mira Road & Bhayandar',href: '/areas/mira-road'   },
   { label: 'Pune (Kothrud & Baner)',href: '/areas/pune'       },
   { label: 'Hinjawadi IT Park',    href: '/areas/hinjawadi'   },
-  { label: 'View All 520+ Areas →',href: '/areas'             },
+  { label: 'View All 695+ Areas →',href: '/areas'             },
 ];
 
 const socialLinks = [

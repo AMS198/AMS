@@ -324,7 +324,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
                     Our technical editorial panel consists of practicing civil engineers, RCC supervisors, and interior finishing specialists with 10+ years of on-ground execution experience across Mumbai, Thane, Navi Mumbai, and Panvel.
                   </p>
                   <div className="flex items-center gap-4 text-xs font-mono text-slate-400">
-                    <span className="text-orange-400 font-bold">140+ Projects Delivered</span>
+                    <span className="text-orange-400 font-bold">200+ Projects Delivered</span>
                     <span>•</span>
                     <span>Zero Quality Compromise</span>
                   </div>

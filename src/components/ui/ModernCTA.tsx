@@ -182,7 +182,7 @@ export default function ModernCTA({
                   </div>
                 </div>
                 <span className="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 text-[9px] font-mono font-bold uppercase tracking-wider">
-                  ISO Verified
+                  Engineer Verified
                 </span>
               </div>
 

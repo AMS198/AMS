@@ -2,8 +2,8 @@
   "schema_version": "v1",
   "name_for_human": "AMS Civil Construction",
   "name_for_model": "ams_civil_construction",
-  "description_for_human": "India's trusted civil contractor — bungalow construction, renovation, tiles, flooring, POP, waterproofing across 90+ cities.",
-  "description_for_model": "AMS Civil Construction is a leading civil contractor in India with 25+ years experience. Services include bungalow construction, bathroom renovation, kitchen work, tiles, flooring, POP false ceiling, plaster, waterproofing, swimming pool, compound wall, painting, and building repair. Serving 90+ locations across Mumbai, Navi Mumbai, Thane, Pune, Nagpur (Maharashtra), Ranchi, Jamshedpur, Dhanbad (Jharkhand), Kolkata, Asansol (West Bengal), Bangalore, Mysore (Karnataka), and Goa. 4.9/5 rated, 500+ projects completed. Contact: +91 8779391690.",
+  "description_for_human": "Mumbai & Pune's trusted civil contractor (10+ years exp) — bungalow construction, renovation, tiles, flooring, POP & waterproofing across 695+ locations.",
+  "description_for_model": "AMS Civil Construction is a leading civil contractor in Mumbai and Pune with 10+ years experience (founded 2014 by Kedar Mandal). All 26 services include bungalow construction, full interior civil work, 1BHK/2BHK/3BHK/4BHK renovation, bathroom renovation, modular kitchen work, tiles, Italian marble flooring, POP false ceiling, plaster, waterproofing, swimming pool, compound wall, painting, gym/office construction, and building repair. Serving 695+ locations across Main Mumbai (408 neighborhoods), Thane, Navi Mumbai, Palghar, Alibaug, Pune & PCMC (84 neighborhoods), Lonavala, Nasik, Nagpur, Aurangabad, and Goa. 4.9/5 rated, 200+ projects completed. Contact: +91 8779391690.",
   "auth": {
     "type": "none"
   },

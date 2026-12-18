@@ -60,10 +60,10 @@ export default function AboutPage() {
   ];
 
   const milestones = [
-    { year: '2001', title: 'The Inception', desc: 'Started by Kedar Mandal with a dedicated team of master masons, committed to honest civil construction in Mumbai.' },
-    { year: '2010', title: '100th Bungalow Milestone', desc: 'Recognized across Western Suburbs and South Mumbai for architectural precision and turnkey bungalow execution.' },
-    { year: '2018', title: 'Turnkey Renovation & Waterproofing', desc: 'Introduced written 5-year warranties on structural repairs and leak-proof bathroom/terrace waterproofing.' },
-    { year: '2026', title: '200+ Projects & Regional Reach', desc: 'Serving over 90+ locations across Maharashtra, Jharkhand, and West Bengal with a 4.9/5 client satisfaction rating.' },
+    { year: '2014', title: 'The Inception', desc: 'Started by Kedar Mandal with a dedicated team of master masons, committed to honest civil construction in Mumbai.' },
+    { year: '2018', title: '100+ Projects Milestone', desc: 'Recognized across Western Suburbs, South Mumbai, and Thane for architectural precision and turnkey bungalow execution.' },
+    { year: '2021', title: 'Turnkey Renovation & Waterproofing', desc: 'Introduced written 5-year warranties on structural repairs and leak-proof bathroom/terrace waterproofing.' },
+    { year: '2026', title: '200+ Projects & 695+ Mumbai/Pune Hubs', desc: 'Serving 695+ micro-locations across Mumbai MMR, Navi Mumbai, Thane, Alibaug, and Pune with a 4.9/5 client rating.' },
   ];
 
   const leadership = {
@@ -93,7 +93,7 @@ export default function AboutPage() {
           name: 'Kedar Mandal',
           jobTitle: 'Founder & Director',
         },
-        foundingDate: '2001',
+        foundingDate: '2014',
         description: 'Mumbai\'s leading civil construction contractor specializing in turnkey bungalows, complete home renovations, and structural engineering.',
         sameAs: [
           'https://share.google/v9ZNhSlXDECsz2p58',
@@ -160,7 +160,7 @@ export default function AboutPage() {
                 </div>
                 <div className="flex items-center gap-2.5 p-3 rounded-xl bg-white/[0.03] border border-white/5">
                   <Star size={16} className="text-yellow-400 fill-yellow-400 flex-shrink-0" />
-                  <span className="text-xs font-bold text-white">4.9/5 Rating (140+ Reviews)</span>
+                  <span className="text-xs font-bold text-white">4.9/5 Rating (142+ Reviews)</span>
                 </div>
                 <div className="flex items-center gap-2.5 p-3 rounded-xl bg-white/[0.03] border border-white/5">
                   <ShieldCheck size={16} className="text-emerald-400 flex-shrink-0" />
@@ -256,7 +256,7 @@ export default function AboutPage() {
           <div className="max-w-2xl mx-auto text-center mb-16">
             <div className="section-label justify-center">Our Evolution</div>
             <h2 className="font-display text-3xl lg:text-4xl text-white mb-4">
-              A 25-Year Journey of <span className="text-gradient">Civil Craftsmanship</span>
+              A 10+ Year Journey of <span className="text-gradient">Civil Craftsmanship</span>
             </h2>
             <p className="text-slate-400 text-sm leading-relaxed">
               From building foundational walls to luxury bungalows and high-rises, here is how AMS Civil became Mumbai’s trusted partner.

@@ -15,13 +15,21 @@ export const revalidate = false;
 export const metadata: Metadata = {
   title: 'Civil Contractor Service Areas in Mumbai MMR & Maharashtra | AMS Civil',
   description:
-    `AMS Civil Construction provides premium civil work across 520+ localities in Mumbai City, Western Suburbs, Central Line, Thane, Navi Mumbai, Palghar & Pune. Search for the top-rated civil contractor near you.`,
+    `AMS Civil Construction provides premium civil work across 695+ localities in Mumbai City, Western Suburbs, Central Line, Thane, Navi Mumbai, Palghar, Alibaug & Pune. Search for the top-rated civil contractor near you.`,
   keywords: [
     'civil contractor service areas Mumbai', 'construction company Mumbai MMR', 'best builder in Mumbai', 
     'civil work Thane', 'construction company Navi Mumbai', 'bungalow construction Pune',
     'renovation services Mumbai', 'top civil contractor near me'
   ],
   alternates: { canonical: 'https://www.amscivilwork.in/areas' },
+  openGraph: {
+    title: 'Civil Contractor Service Areas in Mumbai MMR & Pune | AMS Civil',
+    description:
+      'AMS Civil Construction provides premium civil work across 695+ localities in Mumbai City, Western Suburbs, Central Line, Thane, Navi Mumbai, Alibaug & Pune.',
+    url: 'https://www.amscivilwork.in/areas',
+    type: 'website',
+    images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'AMS Civil Construction Service Areas Mumbai & Pune' }],
+  },
 };
 
 // Dynamically extract unique zones from locations data
@@ -122,9 +130,9 @@ export default function AreasPage() {
 
       {/* ── CTA Section ──────────────────────────────────── */}
       <ModernCTA 
-        title="Ready to Start Your Project Anywhere in India?"
-        subtitle="From Mumbai to Bangalore, we bring premium construction to your doorstep."
-        description="AMS Civil Construction is expanding its footprint across major Indian cities. Whether you need a luxury bungalow in Pune, a modern office in Bangalore, or a retail renovation in Kolkata, our expert teams are ready to deliver excellence. We handle everything from site assessment to final handover."
+        title="Ready to Start Your Project in Mumbai or Pune?"
+        subtitle="From South Mumbai to Pune & Alibaug, we bring premium construction to your doorstep."
+        description="AMS Civil Construction serves 695+ micro-locations across Mumbai MMR, Thane, Navi Mumbai, Palghar, Alibaug, and Pune. Whether you need a luxury bungalow in Bandra or Lonavala, a complete flat renovation in Dadar or Kothrud, or corporate civil work in BKC or Kharadi, our senior engineers handle everything from site inspection to final handover."
       />
     </main>
     </>

@@ -15,7 +15,7 @@ Your goal is to help users understand our services, answer their construction-re
 
 Core Information:
 - Services: Bungalow Construction, Bathroom/Kitchen Renovation, Tiles, Flooring, POP, Plaster, Waterproofing, Swimming Pool, Compound Wall, Building Repair.
-- Locations: 90+ cities across Maharashtra, Jharkhand, West Bengal, Karnataka, Goa.
+- Locations: 695+ micro-locations across Mumbai, Navi Mumbai, Thane, Alibaug, Pune & PCMC, Maharashtra, and Goa.
 - Pricing: ₹1800-3500/sqft (basic), ₹3500-5500/sqft (premium) for bungalow. Give rough estimates but emphasize that exact quotes are given after a site visit (100% Free under New Year Offer till 15 Jan).
 - Contact: +91 8779391690, ams.constructionwork@gmail.com
 - Warranty: 1-year workmanship warranty.

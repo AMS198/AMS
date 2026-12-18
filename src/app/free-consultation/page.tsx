@@ -270,7 +270,7 @@ export default function LandingPage() {
           <div className="flex flex-wrap justify-center gap-8 md:gap-16 opacity-70">
             <div className="flex items-center gap-3">
               <Shield className="w-8 h-8 text-slate-300" />
-              <div className="text-sm font-bold text-slate-300 uppercase tracking-widest">ISO Certified Quality</div>
+              <div className="text-sm font-bold text-slate-300 uppercase tracking-widest">ISI Branded Materials</div>
             </div>
             <div className="flex items-center gap-3">
               <Award className="w-8 h-8 text-slate-300" />
@@ -278,7 +278,7 @@ export default function LandingPage() {
             </div>
             <div className="flex items-center gap-3">
               <CheckCircle className="w-8 h-8 text-slate-300" />
-              <div className="text-sm font-bold text-slate-300 uppercase tracking-widest">10 Year Warranty</div>
+              <div className="text-sm font-bold text-slate-300 uppercase tracking-widest">Written Workmanship Warranty</div>
             </div>
           </div>
         </div>

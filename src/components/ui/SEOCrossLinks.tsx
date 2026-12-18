@@ -18,7 +18,7 @@ export default function SEOCrossLinks({
   const [isOpen, setIsOpen] = useState(false);
 
   // Generate top combinations
-  const topCities = ['borivali', 'andheri', 'bandra', 'thane', 'pune', 'bangalore', 'ranchi', 'kolkata'];
+  const topCities = ['borivali', 'andheri', 'bandra', 'dadar', 'worli', 'powai', 'thane', 'pune', 'baner', 'kharadi', 'kothrud', 'alibaug'];
   
   const crossLinks: { label: string; url: string }[] = [];
   

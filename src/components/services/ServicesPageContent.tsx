@@ -496,7 +496,7 @@ export default function ServicesPageContent() {
           <div className="text-center max-w-xl mx-auto mb-5 sm:mb-7">
             <div className="section-label mx-auto">Regional Coverage Hubs</div>
             <h2 className="font-display text-xl sm:text-3xl lg:text-4xl text-white mt-3 mb-2">
-              Civil Contractors Across <span className="text-gradient">40+ Areas</span>
+              Civil Contractors Across <span className="text-gradient">695+ Areas</span>
             </h2>
             <p className="text-slate-400 text-xs sm:text-sm">
               Dedicated site engineers and artisan teams deployed across Mumbai &amp; Thane for fast on-site visits.

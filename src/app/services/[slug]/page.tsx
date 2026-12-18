@@ -288,7 +288,7 @@ export default async function ServicePage(props: { params: Promise<{ slug: strin
               <div className="grid grid-cols-2 gap-3 mb-8">
                 <div className="flex items-center gap-2.5 p-3 rounded-xl bg-white/[0.03] border border-white/5">
                   <Star size={16} className="text-yellow-400 fill-yellow-400 flex-shrink-0" />
-                  <span className="text-xs font-bold text-white">4.9/5 Rating (140+ Reviews)</span>
+                  <span className="text-xs font-bold text-white">4.9/5 Rating (142+ Reviews)</span>
                 </div>
                 <div className="flex items-center gap-2.5 p-3 rounded-xl bg-white/[0.03] border border-white/5">
                   <ShieldCheck size={16} className="text-emerald-400 flex-shrink-0" />
@@ -568,9 +568,9 @@ export default async function ServicePage(props: { params: Promise<{ slug: strin
                 areas: ['Vashi', 'Nerul', 'Kharghar', 'Panvel', 'Belapur', 'Airoli'],
               },
               {
-                zone: 'Maharashtra & Pan-India',
-                tag: 'Regional Hubs',
-                areas: ['Pune', 'Hadapsar', 'Nasik', 'Nagpur', 'Ranchi', 'Kolkata'],
+                zone: 'Pune & Regional Hubs',
+                tag: 'Turnkey Expansion',
+                areas: ['Pune', 'Koregaon Park', 'Baner', 'Hinjawadi', 'Alibaug', 'Lonavala'],
               },
             ].map((reg) => (
               <div
