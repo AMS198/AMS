@@ -11,17 +11,17 @@ const COLLECTION = 'festivals';
 
 export const dynamic = 'force-dynamic';
 
-/* ── Initial Seed Data (Diwali & Chhath Puja Offer) ────── */
+/* ── Initial Seed Data (New Year 2027 Special Offer) ────── */
 const DEFAULT_CAMPAIGN = {
-  title: 'Happy Diwali & Happy Chhath Puja',
-  sanskritTag: '॥ शुभ दीपावली एवं महापर्व छठ पूजा महोत्सव ॥',
-  message: 'AMS Civil Construction brings Special FREE QUOTATION OFFER for your home construction, renovation & interior needs this festive season!',
-  posterImage: '/diwali-chhath-offer.jpg',
-  startDate: '2026-10-24',
-  endDate: '2026-11-18',
+  title: 'Happy New Year 2027 Offer',
+  sanskritTag: '॥ नूतन वर्षारंभ एवं नववर्ष विशेष ऑफर ॥',
+  message: 'AMS Civil Construction brings a Special New Year FREE SITE VISIT & QUOTATION OFFER for your home construction, renovation & interior needs (Valid till 15 Jan)!',
+  posterImage: '/new-year-offer.jpg',
+  startDate: '2026-12-18',
+  endDate: '2027-01-15',
   ctaText: 'Claim Free Quotation & Site Visit',
   ctaLink: '/free-consultation',
-  whatsappMessage: '🪔 Happy Diwali & Happy Chhath Puja! ✨\n\nAMS Civil Construction is offering a Special FREE QUOTATION for Bungalow Construction, Home Renovation, Modular Kitchen, Bathroom Remodeling & Civil Work!\n\n📞 Call/WhatsApp: +91 87793 91690 / +91 90042 98911\n🌐 Website: https://www.amscivilwork.in/free-consultation',
+  whatsappMessage: '🎉 Happy New Year 2027 Special Offer! ✨\n\nAMS Civil Construction is offering a 100% FREE SITE VISIT & QUOTATION (Valid till 15 Jan) for Bungalow Construction, Home Renovation, Modular Kitchen, Bathroom Remodeling & Civil Work!\n\n📞 Call/WhatsApp: +91 87793 91690 / +91 90042 98911\n🌐 Website: https://www.amscivilwork.in/free-consultation',
   isActive: true,
   createdAt: new Date(),
   updatedAt: new Date(),

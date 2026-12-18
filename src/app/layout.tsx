@@ -1,4 +1,4 @@
-﻿// src/app/layout.tsx
+// src/app/layout.tsx
 // Root layout with comprehensive SEO — targeting all Mumbai areas
 
 import type { Metadata } from 'next';
@@ -403,9 +403,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* PWA Manifest */}
         <link rel="manifest" href="/manifest.json" />
 
-        {/* AI Discoverability — llms.txt standard */}
+        {/* AI Discoverability — llms.txt & RSS Feed standards */}
         <link rel="help" href="/llms.txt" type="text/plain" title="LLM Information" />
         <link rel="alternate" href="/llms-full.txt" type="text/plain" title="LLM Full Information" />
+        <link rel="alternate" type="application/rss+xml" title="AMS Civil Construction Technical Blog RSS Feed" href="/feed.xml" />
 
         {/* Geo tags for local SEO */}
         <meta name="geo.region"      content="IN-MH" />

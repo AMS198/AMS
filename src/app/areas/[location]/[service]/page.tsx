@@ -9,14 +9,15 @@ export const revalidate = false;
 export const dynamicParams = false;
 
 const CORE_LOCATIONS = [
-  'bandra','andheri','thane','pune','kurla','dadar','borivali','malad',
+  'bandra','andheri','thane','pune','kurla','dadar','dadar-west','borivali','malad',
   'kandivali','goregaon','vashi','powai','worli','lower-parel','bandra-kurla-complex',
   'andheri-west','andheri-east','bandra-west','borivali-west','malad-west','kandivali-west',
   'ghatkopar','mulund','chembur','santacruz','vile-parle','khar','juhu','bhayandar','mira-road',
-  'navi-mumbai','panvel','kharghar','nerul','airoli','kalyan','dombivli',
+  'navi-mumbai','cbd-belapur','panvel','kharghar','nerul','airoli','kalyan','dombivli','alibaug',
   // Top Pune High-Value Hubs
   'kothrud','hinjawadi','baner','wakad','viman-nagar','kalyani-nagar','koregaon-park','kharadi',
-  'hadapsar','pimpri-chinchwad','aundh','bavdhan','pimple-saudagar','magarpatta'
+  'hadapsar','pimpri-chinchwad','aundh','bavdhan','pimple-saudagar','magarpatta',
+  'wadgaon-sheri','keshav-nagar','tathawade','karve-nagar','sadashiv-peth'
 ];
 
 export async function generateStaticParams() {

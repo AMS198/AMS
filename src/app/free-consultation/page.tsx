@@ -95,7 +95,7 @@ export default function LandingPage() {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-left max-w-xl mx-auto lg:mx-0 mb-8">
                 {[
-                  '100% Free Site Inspection (Diwali Special)',
+                  '100% Free Site Inspection (New Year Special)',
                   'Exact Estimate in 24 Hours',
                   '10+ Years of Expertise',
                   'No Hidden Charges',
@@ -134,7 +134,7 @@ export default function LandingPage() {
               <div className="bg-[#101827] border border-[#1E2D45] rounded-3xl p-8 shadow-2xl relative">
                 {/* Ribbon */}
                 <div className="absolute -top-4 -right-4 bg-gradient-to-r from-orange-600 to-orange-500 text-white font-bold px-4 py-2 rounded-xl shadow-lg transform rotate-3">
-                  Diwali Special!
+                  New Year Offer!
                 </div>
 
                 {success ? (

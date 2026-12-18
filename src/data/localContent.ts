@@ -44,6 +44,21 @@ export const zoneContext: Record<string, string[]> = {
     'a growing township with high demand for premium finishes',
     'the future of systematic urban development'
   ],
+  'Harbour Line':   [
+    'a well-connected Eastern & Harbour Mumbai residential corridor undergoing rapid redevelopment',
+    'an active Mumbai suburban belt with strong demand for flat renovations and waterproofing',
+    'a high-density Mumbai residential hub combining society upgrades and modern interior civil work'
+  ],
+  'Trans-Harbour':  [
+    'a strategic Navi Mumbai commercial-residential growth corridor connecting Thane and Vashi',
+    'a fast-modernizing urban hub with active residential towers and corporate civil upgrades',
+    'a key Navi Mumbai industrial and housing node requiring durable, high-grade construction'
+  ],
+  'Thane':          [
+    'a thriving lake-city and premium residential township hub with modern high-rises and villas',
+    'one of MMR\'s fastest-growing real estate corridors with high demand for turnkey interiors',
+    'a prime residential belt known for gated communities, society redevelopment, and bungalow plots'
+  ],
   'Pune':           [
     'the booming IT and cultural capital of Maharashtra with high residential and commercial construction demand',
     'a dynamic smart city, premier industrial hub, and top residential center with rapid infrastructure expansion',

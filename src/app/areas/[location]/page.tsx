@@ -147,9 +147,13 @@ function getGeoCoordinates(loc: { district: string; slug: string; pincode?: stri
     'Navi Mumbai':      { lat: 19.0330, lon: 73.0297 },
     'Raigad':           { lat: 18.5012, lon: 73.1689 },
     'Pune':             { lat: 18.5204, lon: 73.8567 },
+    'Nasik':            { lat: 20.0110, lon: 73.7903 },
     'Nashik':           { lat: 20.0110, lon: 73.7903 },
     'Nagpur':           { lat: 21.1458, lon: 79.0882 },
     'Aurangabad':       { lat: 19.8762, lon: 75.3433 },
+    'Wardha':           { lat: 20.7453, lon: 78.6022 },
+    'North Goa':        { lat: 15.4909, lon: 73.8278 },
+    'South Goa':        { lat: 15.2832, lon: 73.9862 },
   };
   const b = base[loc.district] || { lat: 19.0760, lon: 72.8777 };
   // Add micro-offset per slug (±0.03 degrees ≈ 3km) for hyperlocal uniqueness

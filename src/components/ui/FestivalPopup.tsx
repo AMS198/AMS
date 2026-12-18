@@ -30,6 +30,10 @@ interface DynamicFestivalRange {
   message: string;
   themeGradient: string;
   ringGlow: string;
+  posterImage?: string;
+  ctaText?: string;
+  ctaLink?: string;
+  whatsappMessage?: string;
   subDays?: Record<number, { title?: string; sanskritTag?: string; message?: string }>;
 }
 
@@ -248,6 +252,27 @@ const dynamicFestivalRanges: DynamicFestivalRange[] = [
     ringGlow: 'rgba(249,115,22,0.35)',
   },
 
+  {
+    id: 'new-year-2027',
+    start: '2026-12-18',
+    end: '2027-01-15',
+    title: 'New Year 2027 Special Offer',
+    sanskritTag: '॥ नूतन वर्षारंभ • 100% Free Site Visit ॥',
+    artType: 'star',
+    message: 'Ring in the New Year 2027 with a brand-new space! Book a 100% Free Site Visit & 24-Hr BOQ Estimate (Valid till 15 Jan).',
+    themeGradient: 'from-[#0e172a] via-[#090e1a] to-[#04070d]',
+    ringGlow: 'rgba(147,197,253,0.35)',
+    posterImage: '/new-year-offer.jpg',
+    ctaText: 'Claim Free Quotation & Site Visit',
+    ctaLink: '/free-consultation',
+    whatsappMessage: '🎉 Happy New Year 2027 Special Offer! ✨\n\nAMS Civil Construction is offering a 100% FREE SITE VISIT & QUOTATION (Valid till 15 Jan) for Bungalow Construction, Home Renovation, Modular Kitchen, Bathroom Remodeling & Civil Work!\n\n📞 Call/WhatsApp: +91 87793 91690 / +91 90042 98911\n🌐 Website: https://www.amscivilwork.in/free-consultation',
+    subDays: {
+      8: { title: 'Merry Christmas & New Year Offer', sanskritTag: 'Peace On Earth • New Year Special', message: 'Wishing you a joyful Christmas! Book your 100% Free Site Visit & Quote under our New Year Special Offer.' },
+      15: { title: 'Happy New Year 2027!', sanskritTag: '॥ नूतन वर्षारंभ की शुभकामनाएं ॥', message: 'Welcome 2027! Lay a strong foundation for your dream home with 100% Free Site Visit & Quotation (till 15 Jan).' },
+      28: { title: 'Makar Sankranti & New Year Offer', sanskritTag: '॥ मकर संक्रान्ति विशेष ऑफर ॥', message: 'May your dreams soar high! Last few days to claim your 100% Free Site Visit & Estimate (Valid till 15 Jan).' },
+    },
+  },
+
   // --- 2027 ---
   {
     id: 'navratri-2027',
@@ -464,14 +489,14 @@ export default function FestivalPopup() {
         if (typeof window !== 'undefined') {
           const cached = sessionStorage.getItem('ams_fest_cache');
           if (cached) {
-            try { data = JSON.parse(cached); } catch {}
+            try { data = JSON.parse(cached); } catch { }
           }
         }
         if (!data) {
           const res = await fetch('/api/festivals?public=true');
           data = await res.json();
           if (data && typeof window !== 'undefined') {
-            try { sessionStorage.setItem('ams_fest_cache', JSON.stringify(data)); } catch {}
+            try { sessionStorage.setItem('ams_fest_cache', JSON.stringify(data)); } catch { }
           }
         }
         // data loaded
@@ -523,6 +548,10 @@ export default function FestivalPopup() {
               artType: range.artType,
               themeGradient: range.themeGradient,
               ringGlow: range.ringGlow,
+              posterImage: range.posterImage,
+              ctaText: range.ctaText,
+              ctaLink: range.ctaLink,
+              whatsappMessage: range.whatsappMessage,
             };
             break;
           }
@@ -595,7 +624,7 @@ export default function FestivalPopup() {
             await navigator.share({
               files: [file],
               title: activeFestival.title,
-              text: activeFestival.whatsappMessage || `🪔 ${activeFestival.title}! ✨\n\nAMS Civil Construction brings Special FREE QUOTATION OFFER for your Home & Construction Needs!\n\n📞 Call/WhatsApp: +91 87793 91690 / +91 90042 98911\n🌐 https://www.amscivilwork.in/free-consultation`,
+              text: activeFestival.whatsappMessage || `✨ ${activeFestival.title}! 🎉\n\nAMS Civil Construction brings Special FREE QUOTATION OFFER for your Home & Construction Needs!\n\n📞 Call/WhatsApp: +91 87793 91690 / +91 90042 98911\n🌐 https://www.amscivilwork.in/free-consultation`,
             });
             return;
           }
@@ -606,7 +635,7 @@ export default function FestivalPopup() {
         // WhatsApp Web / App direct message fallback
         const shareText = encodeURIComponent(
           activeFestival.whatsappMessage ||
-          `🪔 ${activeFestival.title}! ✨\n\n` +
+          `✨ ${activeFestival.title}! 🎉\n\n` +
           'AMS Civil Construction is offering a Special FREE QUOTATION for Bungalow Construction, Home Renovation, Modular Kitchen, Bathroom Remodeling & Civil Work!\n\n' +
           '📞 Call/WhatsApp: +91 87793 91690 / +91 90042 98911\n' +
           '🌐 Website: https://www.amscivilwork.in/free-consultation'
@@ -660,6 +689,7 @@ export default function FestivalPopup() {
     if (activeFestival.posterImage) {
       const a = document.createElement('a');
       const safeName = activeFestival.title.replace(/[^a-zA-Z0-9]+/g, '-').toLowerCase();
+      a.href = activeFestival.posterImage;
       a.download = `${safeName || 'festival'}-poster.jpg`;
       document.body.appendChild(a);
       a.click();
@@ -739,9 +769,8 @@ export default function FestivalPopup() {
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.93, y: 10 }}
               transition={{ type: 'spring', damping: 26, stiffness: 320 }}
-              className={`relative w-full ${
-                activeFestival.posterImage ? 'max-w-[360px] sm:max-w-[420px]' : 'max-w-[340px] sm:max-w-[380px]'
-              } bg-[#070A12] border border-amber-500/40 rounded-3xl shadow-[0_0_80px_rgba(245,158,11,0.35)] z-10 flex flex-col my-auto overflow-hidden ring-1 ring-amber-400/20 max-h-[95vh]`}
+              className={`relative w-full ${activeFestival.posterImage ? 'max-w-[360px] sm:max-w-[420px]' : 'max-w-[340px] sm:max-w-[380px]'
+                } bg-[#070A12] border border-amber-500/40 rounded-3xl shadow-[0_0_80px_rgba(245,158,11,0.35)] z-10 flex flex-col my-auto overflow-hidden ring-1 ring-amber-400/20 max-h-[95vh]`}
             >
               {/* Close Button */}
               <button
@@ -796,7 +825,7 @@ export default function FestivalPopup() {
                         className="bg-[#25D366] hover:bg-[#20ba59] text-white font-bold py-2 px-2.5 rounded-lg flex items-center justify-center gap-1.5 text-[11px] sm:text-xs shadow-[0_3px_12px_rgba(37,211,102,0.3)] transition-all cursor-pointer active:scale-95 disabled:opacity-60"
                       >
                         <svg viewBox="0 0 24 24" className="w-4 h-4 flex-shrink-0 fill-white" xmlns="http://www.w3.org/2000/svg">
-                          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.414z"/>
+                          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.414z" />
                         </svg>
                         <span>{isSharing ? 'Sharing...' : 'Share Poster'}</span>
                       </button>
@@ -921,7 +950,7 @@ export default function FestivalPopup() {
                         <div className="w-4 h-4 border-2 border-white/40 border-t-white rounded-full animate-spin" />
                       ) : (
                         <svg viewBox="0 0 24 24" className="w-5 h-5 flex-shrink-0 fill-white" xmlns="http://www.w3.org/2000/svg">
-                          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.414z"/>
+                          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.414z" />
                         </svg>
                       )}
                       <span>{isSharing ? 'Preparing Photo...' : 'Share Photo on WhatsApp'}</span>

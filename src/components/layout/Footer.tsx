@@ -81,7 +81,7 @@ export default function Footer() {
           <div className="max-w-xl">
             <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-orange-500/10 border border-orange-500/20 text-orange-400 text-[10px] font-mono font-semibold uppercase tracking-wider mb-2.5">
               <span className="w-1.5 h-1.5 rounded-full bg-orange-500 animate-pulse" />
-              <span>Diwali Festive Offer • 100% Free Site Visit &amp; 24-Hr Quotation</span>
+              <span>New Year Special Offer • 100% Free Site Visit &amp; 24-Hr Quotation</span>
             </div>
             <h3 className="font-display text-white text-xl sm:text-2xl lg:text-3xl font-black leading-tight tracking-tight">
               Ready to Start Your <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-orange-500 to-amber-200">Dream Project?</span>

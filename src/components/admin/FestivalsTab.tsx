@@ -81,17 +81,17 @@ export default function FestivalsTab() {
 
   const openCreateModal = () => {
     setEditingItem(null);
-    setTitle('Happy Diwali & Happy Chhath Puja');
-    setSanskritTag('॥ शुभ दीपावली एवं महापर्व छठ पूजा महोत्सव ॥');
-    setMessage('AMS Civil Construction brings Special FREE QUOTATION OFFER for your home construction, renovation & interior needs this festive season!');
-    setPosterImage('/diwali-chhath-offer.jpg');
+    setTitle('Happy New Year 2027 Offer');
+    setSanskritTag('॥ नूतन वर्षारंभ एवं नववर्ष विशेष ऑफर ॥');
+    setMessage('AMS Civil Construction brings a Special New Year FREE SITE VISIT & QUOTATION OFFER for your home construction, renovation & interior needs (Valid till 15 Jan)!');
+    setPosterImage('/new-year-offer.jpg');
     setStartDate(todayStr);
-    setEndDate(`${yyyy}-11-18`);
+    setEndDate('2027-01-15');
     setCtaText('Claim Free Quotation & Site Visit');
     setCtaLink('/free-consultation');
     setWhatsappMessage(
-      '🪔 Happy Diwali & Happy Chhath Puja! ✨\n\n' +
-      'AMS Civil Construction is offering a Special FREE QUOTATION for Bungalow Construction, Home Renovation, Modular Kitchen, Bathroom Remodeling & Civil Work!\n\n' +
+      '🎉 Happy New Year 2027 Special Offer! ✨\n\n' +
+      'AMS Civil Construction is offering a 100% FREE SITE VISIT & QUOTATION (Valid till 15 Jan) for Bungalow Construction, Home Renovation, Modular Kitchen, Bathroom Remodeling & Civil Work!\n\n' +
       '📞 Call/WhatsApp: +91 87793 91690 / +91 90042 98911\n' +
       '🌐 Website: https://www.amscivilwork.in/free-consultation'
     );
@@ -513,7 +513,7 @@ export default function FestivalsTab() {
                   required
                   value={title}
                   onChange={e => setTitle(e.target.value)}
-                  placeholder="e.g. Happy Diwali & Happy Chhath Puja"
+                  placeholder="e.g. Happy New Year 2027 Offer"
                   className="w-full px-3.5 py-2.5 rounded-xl bg-[#161F2E] border border-[#1E2D45] text-white text-xs focus:border-amber-500 focus:outline-none"
                 />
               </div>
@@ -527,7 +527,7 @@ export default function FestivalsTab() {
                   type="text"
                   value={sanskritTag}
                   onChange={e => setSanskritTag(e.target.value)}
-                  placeholder="e.g. ॥ शुभ दीपावली एवं महापर्व छठ पूजा महोत्सव ॥"
+                  placeholder="e.g. ॥ नूतन वर्षारंभ एवं नववर्ष विशेष ऑफर ॥"
                   className="w-full px-3.5 py-2.5 rounded-xl bg-[#161F2E] border border-[#1E2D45] text-white text-xs focus:border-amber-500 focus:outline-none"
                 />
               </div>
@@ -543,7 +543,7 @@ export default function FestivalsTab() {
                     required
                     value={posterImage}
                     onChange={e => setPosterImage(e.target.value)}
-                    placeholder="Upload image or paste image URL (e.g. /diwali-chhath-offer.jpg)"
+                    placeholder="Upload image or paste image URL (e.g. /new-year-offer.jpg)"
                     className="flex-1 px-3.5 py-2.5 rounded-xl bg-[#161F2E] border border-[#1E2D45] text-white text-xs focus:border-amber-500 focus:outline-none font-mono"
                   />
                   <input
@@ -569,10 +569,10 @@ export default function FestivalsTab() {
                   <span>Quick Preset:</span>
                   <button
                     type="button"
-                    onClick={() => setPosterImage('/diwali-chhath-offer.jpg')}
+                    onClick={() => setPosterImage('/new-year-offer.jpg')}
                     className="text-amber-400 underline hover:text-amber-300"
                   >
-                    Current Diwali & Chhath Poster
+                    New Year 2027 Offer Poster
                   </button>
                 </div>
 

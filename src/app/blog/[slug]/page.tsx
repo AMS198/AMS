@@ -150,7 +150,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
       {
         '@type': 'Question',
         name: `What is the average cost of civil work in Mumbai?`,
-        acceptedAnswer: { '@type': 'Answer', text: `The cost varies based on the scope of work and materials used. Contact AMS Civil Construction for a Free Site Visit (Diwali Offer till 15 Nov; nominal visit fee applicable post offer, adjustable in bill) and exact quote.` }
+        acceptedAnswer: { '@type': 'Answer', text: `The cost varies based on the scope of work and materials used. Contact AMS Civil Construction for a Free Site Visit (New Year Offer till 15 Jan; nominal visit fee applicable post offer, adjustable in bill) and exact quote.` }
       },
       {
         '@type': 'Question',
@@ -341,7 +341,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
                 <div className="absolute top-0 right-0 w-32 h-32 bg-orange-500/10 blur-[40px] rounded-full pointer-events-none" />
                 
                 <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-orange-500/20 text-orange-400 text-[11px] font-mono font-bold uppercase tracking-wider mb-4">
-                  <ShieldCheck size={13} /> Diwali & Chhath Offer
+                  <ShieldCheck size={13} /> New Year Special Offer
                 </div>
 
                 <h3 className="text-white font-display text-xl font-bold mb-2">

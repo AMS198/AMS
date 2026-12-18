@@ -17,14 +17,15 @@ const SITE_UPDATED = new Date('2026-05-25');
 /* ── Zone-based priority tiers for crawl budget optimization ── */
 const CORE_ZONES = ['South Mumbai', 'Western Line', 'Central Line', 'Navi Mumbai', 'Pune'];
 const TOP_SLUGS = new Set([
-  'bandra','andheri','thane','pune','kurla','dadar','borivali','malad',
+  'bandra','andheri','thane','pune','kurla','dadar','dadar-west','borivali','malad',
   'kandivali','goregaon','vashi','powai','worli','lower-parel','bandra-kurla-complex',
   'andheri-west','andheri-east','bandra-west','borivali-west','malad-west','kandivali-west',
   'ghatkopar','mulund','chembur','santacruz','vile-parle','khar','juhu','bhayandar','mira-road',
-  'navi-mumbai','panvel','kharghar','nerul','airoli','kalyan','dombivli',
+  'navi-mumbai','cbd-belapur','panvel','kharghar','nerul','airoli','kalyan','dombivli','alibaug',
   // Top Pune & PCMC Metropolitan Hubs
   'kothrud','hinjawadi','baner','wakad','viman-nagar','kalyani-nagar','koregaon-park','kharadi',
-  'hadapsar','pimpri-chinchwad','aundh','bavdhan','pimple-saudagar','magarpatta'
+  'hadapsar','pimpri-chinchwad','aundh','bavdhan','pimple-saudagar','magarpatta',
+  'wadgaon-sheri','keshav-nagar','tathawade','karve-nagar','sadashiv-peth'
 ]);
 
 function getLocationPriority(zone: string, slug: string): number {

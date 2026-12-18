@@ -968,7 +968,7 @@ export default function CalculatorPage() {
           >
             <div className="flex items-center justify-between mb-4">
               <span className="px-2.5 py-1 rounded-full bg-orange-500/20 text-orange-400 border border-orange-500/30 text-[10px] font-mono font-bold uppercase tracking-wider">
-                Diwali Special • 100% Free Site Visit
+                New Year Special • 100% Free Site Visit
               </span>
               <button
                 type="button"
